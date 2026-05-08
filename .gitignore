@@ -1,0 +1,22 @@
+# MATLAB auto-save files
+*.asv
+
+# Compiled MEX files
+*.mex*
+*.mexw64
+*.mexmaci64
+*.mexa64
+
+# Simulink files
+slprj/
+*.slxc
+
+# Temporary files
+*.tmp
+
+# Claude Code settings
+.claude/
+
+# Windows
+desktop.ini
+Thumbs.db
